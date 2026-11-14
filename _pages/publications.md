@@ -148,9 +148,15 @@ Fan Yang, Lei Shu, **Ye Liu**, Kailiang Li, Kai Huang, Yu Zhang, and Yuanhao Sun
 the Next Generation of Smart Farming**”, *The International Conference on Embedded Wireless Systems and Networks (EWSN)*, 2019. 
 [PDF](https://chrisye-liu.github.io/files/fan19paiot.pdf) [BibTex](https://chrisye-liu.github.io/files/bibtex/bib_paiot.txt) [Link](https://dl.acm.org/doi/10.5555/3324320.3324361)
 
+
+Books
+------
+Honggang Wang, Hua Fang, **Ye Liu**, and Ashikur Nobel, "**mHealth Cybersecurity: Ensuring Privacy and Security in the Era of Mobile Healthcare**", Wiley, 2026. ISBN: 978-1-394-38231-6. [Publisher Link](https://www.wiley.com/en-ca/shop/general-introductory-computer-science/mhealth-cybersecurity-ensuring-privacy-and-security-in-the-era-of-mobile-healthcare-p-9781394382316).
+
 Book Chapters
 ------
-Guangchi Liu, Qi Chen, **Ye Liu**, and Qing Yang,“**Localization in Cyber-Physical Systems**”,*Cyber-Physical Systems：Foundations, Principles and Applications*, 2017. [PDF](https://chrisye-liu.github.io/files/guang17localization.pdf) [BibTex](https://chrisye-liu.github.io/files/bibtex/bib_rfid.txt) [Link](https://www.sciencedirect.com/science/article/pii/B9780128038017000146?via%3Dihub)
+Guangchi Liu, Qi Chen, **Ye Liu**, and Qing Yang, "**Localization in Cyber-Physical Systems**", *Cyber-Physical Systems: Foundations, Principles and Applications*, 2017. [PDF](https://chrisye-liu.github.io/files/guang17localization.pdf) [BibTex](https://chrisye-liu.github.io/files/bibtex/bib_rfid.txt) [Link](https://www.sciencedirect.com/science/article/pii/B9780128038017000146?via%3Dihub)
+
 
 Thesis
 ------
