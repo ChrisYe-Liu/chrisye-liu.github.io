@@ -19,7 +19,7 @@ Research Areas
 ------
 * Internet of Things and Wireless Sensor Networks
 * Energy Harvesting and Wireless Power Transfer
-* Tiny Machine Learning (TinyML) and Edge Intelligence
+* Tiny Machine Learning (TinyML) and Physical AI
 * Smart Agriculture, Smart City, Noise Mapping, etc.
 
 ------
