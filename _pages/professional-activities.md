@@ -71,7 +71,7 @@ The Asia Pacific Web (APWeb) and Web-Age Information Management (WAIM) Joint Int
 
 The International Wireless Communications & Mobile Computing Conference (IWCMC) 2023, 2024
 
-IEEE International Mediterranean Conference on Communications and Networking (MeditCom) 2023, 2024, 2025, 2026
+IEEE International Mediterranean Conference on Communications and Networking (MeditCom) 2023, 2024, 2025, 2026, 2027
 
 The Workshop on Crystal-Free/-Less Radio and System-based Research for IoT (CrystalFreeIoT) 2024
 

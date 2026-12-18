@@ -27,6 +27,7 @@ Research Areas
 News
 ------
 
+* [12/2026] Invited to serve as TPC member for [the 2027 IEEE International Mediterranean Conference on Communications and Networking (IEEE MeditCom 2027)](https://meditcom2027.ieee-meditcom.org/).
 * [11/2026] Our new book, **"mHealth Cybersecurity: Ensuring Privacy and Security in the Era of Mobile Healthcare,"** has been published by Wiley! [Publisher Link](https://www.wiley.com/en-ca/shop/general-introductory-computer-science/mhealth-cybersecurity-ensuring-privacy-and-security-in-the-era-of-mobile-healthcare-p-9781394382316).
 * [09/2026] Invited to serve as TPC member for [IEEE ICC 2027 - IOT (ICC 2027 - IEEE International Conference on Communications: Next-Generation Networking and Internet)](https://icc2027.ieee-icc.org/).
 * [08/2026] Invited to serve as TPC member for [IEEE ICC 2027 - IOT (ICC 2027 - IEEE International Conference on Communications: IoT & Sensor Networks)](https://icc2027.ieee-icc.org/).
